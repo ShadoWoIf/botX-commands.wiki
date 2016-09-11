@@ -59,7 +59,6 @@ Bouncer
 |!blinfo | | get information required to blacklist a song |
 |!cycleguard | | toggles the cycleguard |
 |!dclookup / !dc | (@user) | do dclookup for user |
-|!english | @user | ask user to speak english (asked in the language they set plug to) |
 |!eta | (@user) | shows when user will reach the booth |
 |!filter | | toggles the chat filter |
 |!forceskip | | forceskips the current song |
@@ -165,4 +164,18 @@ Images
 |!noregret | | ![](http://i.imgur.com/MKwNdPd.gif) |
 |!tinytrust | | ![](https://s-media-cache-ak0.pinimg.com/564x/85/65/82/856582bb3a8668a84c3df05427ebcc16.jpg) |
 |!brablaugh | | ![](http://i.imgur.com/BriNP.gif) |
-|!hug | | ![](http://data1.whicdn.com/images/64369475/large.gif) |
+|!headpats | | ![](http://i.imgur.com/aWgb4AL.gif) |
+|!evillaugh | | ![](https://66.media.tumblr.com/c81445923f61afd3b42fc99273163785/tumblr_myyk5n1pjP1tok0bho1_500.gif) |
+|!blush | | ![](https://img.buzzfeed.com/buzzfeed-static/static/2014-06/4/16/enhanced/webdr03/anigif_enhanced-buzz-26711-1401913848-7.gif) |
+|!megablush | | ![](http://67.media.tumblr.com/6a3e50286b6f45fd74c515b66f81e471/tumblr_ni8yoi6qLO1u55xnmo4_500.gif) |
+|!sleepy | | ![](http://67.media.tumblr.com/tumblr_lxckd2bgyW1qkukto.gif) |
+|!tableflip | | ![](http://i.imgur.com/ayAyZ6v.gif) |
+|!bye | | ![](https://media.giphy.com/media/10LKovKon8DENq/giphy.gif) |
+|!cute | | ![](http://i.imgur.com/0hvcXXS.gif) |
+|!gm | | ![](http://img1.joyreactor.cc/pics/post/Anime-%D0%B3%D0%B8%D1%84%D0%BA%D0%B8-Acchi-Kocchi-Tsumiki-Miniwa-454621.gif) |
+|!hypnotoad | | ![](https://mlpforums.com/uploads/post_images/img-1384034-1-Bxp9A4B.gif) |
+|!stressed | | ![](https://cdn.discordapp.com/attachments/206337582739619841/221729203140296725/tumblr_miy7lmhgvn1rkmjjzo1_500.gif) |
+|!sad | | ![](http://33.media.tumblr.com/205b4c6c68bdaa299d7f529f4a35cb05/tumblr_n7qysx1vL81qcwhdyo1_500.gif) |
+|!teatime | | ![](http://25.media.tumblr.com/f451844fa1c44f7e07fff34f44472cb9/tumblr_mvitntZkHM1rmhhnno1_500.gif) |
+|! | | ![]() |
+|! | | ![]() |
